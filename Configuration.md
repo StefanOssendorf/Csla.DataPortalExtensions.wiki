@@ -9,6 +9,10 @@ csproj property group entries:
 
 As the names suggest these properties add a static prefix or suffix to every generated extension method.
 
+
+### How to use the configuration options
+For the csproj property group items it's straight forward:  
+
 csproj example:
 
 ```xml
